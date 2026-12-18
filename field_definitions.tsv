@@ -78,6 +78,6 @@ ecoregion	string	default	collection	Inferred RESOLVE defined ecoregion based on 
 biome	string	default	collection	Inferred RESOLVE defined biome based on the collection coordinates.
 realm	string	default	collection	inferred RESOLVE defined realm based on collection coordinates.
 sovereign_inst	string	default	identifier	Institution with sovereignty over the physical specimen.
-release status  string  default  specimen  The release status of the record
+release status	string	default	specimen	The release status of the record
 created_at	string:date	%Y-%m-%d	identifier	The date when the record was first created in the database in GMT (UTC+0).
 updated_at	string:date	%Y-%m-%d	identifier	The date when the record was last modified in the database in GMT (UTC+0).
